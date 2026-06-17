@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Start-Process \"C:\\\\Users\\\\LENOVO\\\\Desktop\\\\ai\\\\hijri-gregorian-landing.html\")",
+      "Bash(mkdir -p PDF Excel \"مستندات نصية\")",
+      "Bash(mv *.pdf PDF/)",
+      "Bash(mv *.xls *.xlsx *.ods Excel/)",
+      "Bash(mv *.odt *.txt \"مستندات نصية/\")"
+    ]
+  }
+}
